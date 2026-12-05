@@ -1,4 +1,4 @@
-
+﻿
 ## Arduino Library for DFRobot C4001 mmWave Presence Sensors 
 
 This library works for these two DFRobot modules,
@@ -253,7 +253,7 @@ Parts of the example sketch can be modified or enabled to do different things, s
 
 * Has full communications error detection, with timeouts. Every method returns `true` (success) or `false` (failed). Data is returned via pointer parameters.
 
-* Uses a state machine for processing UART messages received from the mmWave board. This detects corrupted messages, and synchroizes if reading starts in the middle of a message.
+* Uses a state machine for processing UART messages received from the mmWave board. This detects corrupted messages, and sychronizes if reading starts in the middle of a message.
 
 * Debug output is enabled/disabled with `#define DEBUG`, using the `C4001_LOGERROR(s)` and `C4001_PRINT(s)` macros. Also validates the configuration parameters using `C4001_ASSERT()`.
 
@@ -261,7 +261,7 @@ Parts of the example sketch can be modified or enabled to do different things, s
 
 * Useful descriptions of each method, to help understand what it does, and why.
 
-* Advantage or Disadvantage? This library supports only the UART protocol. I2C (for the SEN0610 only) is not supported. I'm not sure why you would need to use I2C, because communications speed is not an issue.
+* Advantage or Disadvantage? This library supports only the UART protocol. I2C (for the SEN0610 only) is not supported. However, using I2C would free up a serial port or two, and would allow two devices 0x2A/0x2B to be connected, so maybe I'll add I2C support later.)
 
 * The example sketch shows how to change the baud rate and save it to Flash memory, see `changeBaudRate(ulong newBaudRate)`.
 
@@ -272,7 +272,7 @@ Parts of the example sketch can be modified or enabled to do different things, s
 <a name="board-versions"></a>
 ## Version numbers of boards used for testing
 
-You may find there are differences in behaviour between different versions of the board's hardware or firmware. These are the versions for my two boards. Please let me know if you find any differences with your board's behaviour which affects this library.
+You may find there are differences in behaviour between different versions of the board's hardware or firmware. These are the versions for my two boards. Please let me know if you find any differences with your board's behaviour which affect this library.
 
 **SEN0610 12m** \
 HardwareVersion: JYSJ_426_A01_H \
@@ -309,7 +309,7 @@ https://github.com/DFRobot/DFRobot_C4001
 <a name="revision-history"></a>
 ## Revision History
 
-| Date       | Revision | Changes      |
+| Date       | Version  | Changes      |
 |:---------- |:---------| :----------- |
 | 2026.11.09 | 1.0.0    | Improved state machine to receive and parse messages <br/> Tested on Arduino Due |
 | 2026.11.07 | 0.0.1    | Tested on STM32 Nucleo-64, Arduino Zero, Arduino Uno (5V) and ESP32-C3-DevKitC |
